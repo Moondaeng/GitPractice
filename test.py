@@ -1,1 +1,1 @@
-aaa
+print("git commit test")
