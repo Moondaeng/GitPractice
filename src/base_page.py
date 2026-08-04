@@ -3,3 +3,7 @@ class BasePage:
     def __init__(self, sleep=300):
         self.sleep = 300
 print("self and sleep")
+print("self and sleep")
+print("self and sleep")
+
+
